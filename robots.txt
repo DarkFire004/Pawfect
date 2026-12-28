@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://headless-dxkgjdoclaw-antarikshjain333-1410.wix-site-host.com/sitemap.xml
